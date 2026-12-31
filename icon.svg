@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" fill="none">
+  <defs>
+    <linearGradient id="sg-page-left" x1="6" y1="8" x2="17" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#4F8DF7"/>
+      <stop offset="1" stop-color="#6C63E8"/>
+    </linearGradient>
+    <linearGradient id="sg-page-right" x1="19" y1="7" x2="30" y2="28" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#32B8A0"/>
+      <stop offset="1" stop-color="#2A8FE8"/>
+    </linearGradient>
+  </defs>
+  <path d="M6 8.8c3.9-.9 7.4-.4 11.2 1.8v16.2c-3.8-2.2-7.3-2.7-11.2-1.8V8.8Z" fill="url(#sg-page-left)" fill-opacity=".16" stroke="url(#sg-page-left)" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M30 8.8c-3.9-.9-7.4-.4-11.2 1.8v16.2c3.8-2.2 7.3-2.7 11.2-1.8V8.8Z" fill="url(#sg-page-right)" fill-opacity=".16" stroke="url(#sg-page-right)" stroke-width="1.7" stroke-linejoin="round"/>
+  <path d="M18.4 10.6v16.2" stroke="#365FC8" stroke-width="1.5" stroke-linecap="round"/>
+  <path d="m11.1 15.5.95 2.35 2.35.95-2.35.95-.95 2.35-.95-2.35-2.35-.95 2.35-.95.95-2.35Z" fill="#3C78E8"/>
+  <path d="M23.5 14.2h2.9M23.5 18h2.9" stroke="#257EAF" stroke-width="1.7" stroke-linecap="round"/>
+  <circle cx="24.4" cy="22.2" r="1.35" fill="#2EA9A0"/>
+</svg>

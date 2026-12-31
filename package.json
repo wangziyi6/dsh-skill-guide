@@ -1,0 +1,66 @@
+{
+  "name": "dsh-skill-guide",
+  "version": "3.0.0",
+  "private": true,
+  "description": "技能工作台：一个本地 DSH 插件，三个页签统一管理本机全部技能——按来源分组浏览与启停（详情含四段中文讲解与源仓库链接）、从 ClawHub/skills.sh/GitHub 发现安装、统一回收站（恢复与彻底删除）。",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./dist/client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "dist/client.js",
+    "data/skills.json",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "README.zh.md",
+    "docs/DATA.md",
+    "docs/WORKBENCH.md",
+    "THIRD_PARTY_NOTICES.md",
+    "vendor",
+    "LICENSE"
+  ],
+  "engines": {
+    "dsh": "^0.4.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-slots",
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  },
+  "scripts": {
+    "build": "node scripts/build-client.mjs",
+    "assemble:data": "node scripts/assemble-data.mjs",
+    "validate:data": "node scripts/validate-data.mjs",
+    "audit:sources": "node scripts/audit-sources.mjs",
+    "test": "node --test tests/*.test.mjs",
+    "check": "npm run build && npm run validate:data && npm test"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "happy-dom": "^20.0.11",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "fflate": "0.8.3"
+  },
+  "bundledDependencies": ["fflate"]
+}

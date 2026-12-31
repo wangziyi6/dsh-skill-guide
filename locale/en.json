@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Skill workbench",
+    "description": "One local plugin, three tabs managing every local skill: Manage (grouped browsing with enable/disable, four-part Chinese guides, and source repository links), Discover (install from ClawHub, skills.sh, and GitHub), and Trash (unified restore and permanent delete across sources)."
+  }
+}
