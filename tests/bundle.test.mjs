@@ -8,7 +8,7 @@ const read = (relative) => readFile(new URL(relative, root), 'utf8')
 test('manifest is the v3 unified workbench with vendored Host services only', async () => {
   const pkg = JSON.parse(await read('package.json'))
   assert.equal(pkg.name, 'dsh-skill-guide')
-  assert.equal(pkg.version, '3.0.0')
+  assert.equal(pkg.version, '1.0.0')
   assert.equal(pkg.type, 'module')
   assert.equal(pkg.dsh.bundle.patch, './cordis.patch.yml')
   assert.equal(pkg.engines.dsh, '^0.4.0-rc.2')

@@ -1,4 +1,4 @@
-# Skill workbench · dsh-skill-guide 3.0.0
+# Skill workbench · dsh-skill-guide 1.0.0
 
 One local DeepSeek Harness plugin, one sidebar entry, three tabs managing every local skill.
 
@@ -10,14 +10,14 @@ One local DeepSeek Harness plugin, one sidebar entry, three tabs managing every 
 
 Runtime-registered virtual skills (e.g. `computer-use`) honestly show their invocation mode without a switch (no host surface); external agent directories sync toggles only.
 
-> Status: 3.0.0 is built and fully verified in an isolated profile including real write lifecycles. **Not installed in your real desktop profile**; switching is yours to confirm.
+> Status: 1.0.0 is built and fully verified in an isolated profile including real write lifecycles. **Not installed in your real desktop profile**; switching is yours to confirm.
 
 ## Install / switch
 
-Artifact: `dsh-skill-guide-3.0.0.tgz`. Do **not** run it alongside the old plugins (route/tool-guard conflicts).
+Artifact: `dsh-skill-guide-1.0.0.tgz`. Do **not** run it alongside the old plugins (route/tool-guard conflicts).
 
 1. In **Plugins**, disable the two original management plugins and any older `dsh-skill-guide` (data untouched).
-2. **Plugins → Add plugin** with the 3.0.0 tarball, enable, refresh.
+2. **Plugins → Add plugin** with the 1.0.0 tarball, enable, refresh.
 3. Rollback = re-enable the old plugins; all state lives in its original locations, no migration.
 
 ## Architecture

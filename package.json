@@ -1,6 +1,6 @@
 {
   "name": "dsh-skill-guide",
-  "version": "3.0.0",
+  "version": "1.0.0",
   "private": true,
   "description": "技能工作台：一个本地 DSH 插件，三个页签统一管理本机全部技能——按来源分组浏览与启停（详情含四段中文讲解与源仓库链接）、从 ClawHub/skills.sh/GitHub 发现安装、统一回收站（恢复与彻底删除）。",
   "type": "module",
@@ -62,5 +62,7 @@
   "dependencies": {
     "fflate": "0.8.3"
   },
-  "bundledDependencies": ["fflate"]
+  "bundledDependencies": [
+    "fflate"
+  ]
 }

@@ -1,8 +1,8 @@
-# 技能工作台 · dsh-skill-guide 3.0.0
+# 技能工作台 · dsh-skill-guide 1.0.0
 
 DeepSeek Harness 的单一本地技能插件：左侧栏一个「技能工作台」，三个页签统一管理本机全部技能。
 
-> 当前状态：3.0.0 已构建并在隔离 profile 完整验收（含真实写生命周期）；**未安装或切换到你的真实 desktop profile**。切换由你确认。
+> 当前状态：1.0.0 已构建并在隔离 profile 完整验收（含真实写生命周期）；**未安装或切换到你的真实 desktop profile**。切换由你确认。
 
 ## 三个页签
 
@@ -16,10 +16,10 @@ DeepSeek Harness 的单一本地技能插件：左侧栏一个「技能工作台
 
 ## 安装与切换（由你确认执行）
 
-安装包：`dsh-skill-guide-3.0.0.tgz`。**不要与旧版或原两个管理插件并行启用**（Explorer 的 API 路由与 `skill` 工具守卫会冲突）：
+安装包：`dsh-skill-guide-1.0.0.tgz`。**不要与旧版或原两个管理插件并行启用**（Explorer 的 API 路由与 `skill` 工具守卫会冲突）：
 
 1. 在 **插件** 页停用 `@linxin666/dsh-client-ui-skill-explorer`、`@michengai/dsh-skills-manager`、旧版 `dsh-skill-guide`（只停用，数据不动）。
-2. **插件 → 添加插件** 选择 `dsh-skill-guide-3.0.0.tgz`，启用后刷新页面。
+2. **插件 → 添加插件** 选择 `dsh-skill-guide-1.0.0.tgz`，启用后刷新页面。
 3. 左侧栏出现唯一的「技能工作台」，三个页签可用；不满意时重新启用旧插件即可回滚，数据都在原位置，无需迁移。
 
 ## 数据与能力来源

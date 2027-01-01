@@ -1,6 +1,6 @@
 # Third-party notices
 
-`dsh-skill-guide` 3.0.0 is a local integration bundle. Its workbench UI (three tabs), shell, build scripts, tests, and the Chinese guide data are MIT-licensed. The Host services of the following upstream works are vendored **without modification** and mounted on this bundle's Cordis context; their browser UIs are not shipped by this package:
+`dsh-skill-guide` 1.0.0 is a local integration bundle. Its workbench UI (three tabs), shell, build scripts, tests, and the Chinese guide data are MIT-licensed. The Host services of the following upstream works are vendored **without modification** and mounted on this bundle's Cordis context; their browser UIs are not shipped by this package:
 
 ## @linxin666/dsh-client-ui-skill-explorer 0.4.45
 
